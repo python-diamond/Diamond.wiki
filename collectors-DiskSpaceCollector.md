@@ -23,7 +23,7 @@ Uses /proc/mounts and os.statvfs() to get disk space usage
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
 <tr><td>byte_unit</td><td>byte,</td><td>Default numeric output(s)</td><td>list</td></tr>
-<tr><td>enabled</td><td>True</td><td>Enable collecting these metrics</td><td>str</td></tr>
+<tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
 <tr><td>exclude_filters</td><td>^/export/home,</td><td>A list of regex patterns. Any filesystem matching any of these patterns will be excluded from disk space metrics collection</td><td>list</td></tr>
 <tr><td>filesystems</td><td>ext2, ext3, ext4, xfs, glusterfs, nfs, ntfs, hfs, fat32, fat16, btrfs</td><td>filesystems to examine</td><td>str</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>

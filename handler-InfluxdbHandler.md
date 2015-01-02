@@ -16,11 +16,10 @@ v1.2 : added a timer to delay influxdb writing in case of failure
 
 - enable it in `diamond.conf` :
 
-```handlers = diamond.handler.influxdbHandler.InfluxdbHandler```
+handlers = diamond.handler.influxdbHandler.InfluxdbHandler
 
 - add config to `diamond.conf` :
 
-```
 [[InfluxdbHandler]]
 hostname = localhost
 port = 8086 #8084 for HTTPS
@@ -30,8 +29,6 @@ username = root
 password = root
 database = graphite
 time_precision = s
-```
-
 #### Options - [Generic Options](Configuration)
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>

@@ -31,10 +31,7 @@ command, other values are ignored.
 #### Example Output
 
 ```
-servers.hostname.mongo.localhost_27017.db_keys.db_nested_key 1
-servers.hostname.mongo.localhost_27017.dbkey 2
-servers.hostname.mongo.localhost_27057.db_keys.db_nested_key 1
-servers.hostname.mongo.localhost_27057.dbkey 2
+__EXAMPLESHERE__
 ```
 
 ### This file was generated from the python source

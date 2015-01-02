@@ -23,9 +23,7 @@ or
 #### Example Output
 
 ```
-servers.hostname.users.kormoc 2
-servers.hostname.users.root 3
-servers.hostname.users.total 5
+__EXAMPLESHERE__
 ```
 
 ### This file was generated from the python source

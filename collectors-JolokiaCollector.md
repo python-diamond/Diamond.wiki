@@ -1,34 +1,22 @@
 JolokiaCollector
 =====
 
-Collects JMX metrics from the Jolokia Agent. Jolokia is an HTTP bridge that
-provides access to JMX MBeans without the need to write Java code. See the
-[Reference Guide](http://www.jolokia.org/reference/html/index.html) for more
-information.
-
-By default, all MBeans will be queried for metrics. All numerical values will
-be published to Graphite; anything else will be ignored. JolokiaCollector will
-create a reasonable namespace for each metric based on each MBeans domain and
-name. e.g) ```java.lang:name=ParNew,type=GarbageCollector``` would become
-```java.lang.name_ParNew.type_GarbageCollector```.
-
-#### Dependencies
-
- * Jolokia
- * A running JVM with Jolokia installed/configured
+Collects Cassandra JMX metrics from the Jolokia Agent.  Extends the
+JolokiaCollector to interpret Histogram beans with information about the
+distribution of request latencies.
 
 #### Example Configuration
+CassandraJolokiaCollector uses a regular expression to determine which
+attributes represent histograms. This regex can be overridden by providing a
+`histogram_regex` in your configuration.  You can also override `percentiles` to
+collect specific percentiles from the histogram statistics.  The format is shown
+below with the default values.
 
-If desired, JolokiaCollector can be configured to query specific MBeans by
-providing a list of ```mbeans```. If ```mbeans``` is not provided, all MBeans
-will be queried for metrics.
-
-JolokiaCollector.conf
+CassandraJolokiaCollector.conf
 
 ```
-    host 'localhost'
-    port '8778'
-    mbeans '"java.lang:name=ParNew,type=GarbageCollector | org.apache.cassandra.metrics:name=WriteTimeouts,type=ClientRequestMetrics"'
+    percentiles '50,95,99'
+    histogram_regex '.*HistogramMicros$'
 ```
 
 #### Options - [Generic Options](Configuration)

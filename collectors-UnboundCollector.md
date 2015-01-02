@@ -5,7 +5,6 @@ Collect stats from the unbound resolver
 
 #### Dependencies
 
-    * subprocess
     * collections.defaultdict or kitchen
 
 

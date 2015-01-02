@@ -16,7 +16,7 @@ like the existing disk check collectors.
 
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
 <tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
-<tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>str</td></tr>
+<tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
 <tr><td>exclude_filters</td><td>,</td><td>A list of regex patterns. Any filesystem matching any of these patterns will be excluded from mount stats metrics collection.</td><td>list</td></tr>
 <tr><td>include_filters</td><td>,</td><td>A list of regex patterns. Any filesystem matching any of these patterns will be included from mount stats metrics collection.</td><td>list</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>

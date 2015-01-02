@@ -2,10 +2,12 @@
 
 Note that the default collectors are noted via the super-script symbol <sup>♦</sup>.
 
+ - [AmavisCollector](collectors-AmavisCollector)
  - [ApcupsdCollector](collectors-ApcupsdCollector)
  - [BeanstalkdCollector](collectors-BeanstalkdCollector)
  - [BindCollector](collectors-BindCollector)
- - [CPUCollector](collectors-CPUCollector) <sup>♦</sup>
+ - [CPUCollector](collectors-CPUCollector)
+ - [CassandraJolokiaCollector](collectors-CassandraJolokiaCollector)
  - [CelerymonCollector](collectors-CelerymonCollector)
  - [CephCollector](collectors-CephCollector)
  - [CephStatsCollector](collectors-CephStatsCollector)
@@ -14,14 +16,14 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [CpuAcctCgroupCollector](collectors-CpuAcctCgroupCollector)
  - [DRBDCollector](collectors-DRBDCollector)
  - [DarnerCollector](collectors-DarnerCollector)
- - [DiskSpaceCollector](collectors-DiskSpaceCollector) <sup>♦</sup>
- - [DiskUsageCollector](collectors-DiskUsageCollector) <sup>♦</sup>
+ - [DiskSpaceCollector](collectors-DiskSpaceCollector)
+ - [DiskUsageCollector](collectors-DiskUsageCollector)
  - [DropwizardCollector](collectors-DropwizardCollector)
  - [DseOpsCenterCollector](collectors-DseOpsCenterCollector)
  - [ElasticSearchCollector](collectors-ElasticSearchCollector)
  - [ElbCollector](collectors-ElbCollector)
  - [EndecaDgraphCollector](collectors-EndecaDgraphCollector)
- - [EntropyStatCollector](collectors-EntropyStatCollector) <sup>♦</sup>
+ - [EntropyStatCollector](collectors-EntropyStatCollector)
  - [ExampleCollector](collectors-ExampleCollector)
  - [EximCollector](collectors-EximCollector)
  - [FilesCollector](collectors-FilesCollector)
@@ -35,11 +37,12 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [HttpCollector](collectors-HttpCollector)
  - [HttpdCollector](collectors-HttpdCollector)
  - [IODriveSNMPCollector](collectors-IODriveSNMPCollector)
+ - [IPCollector](collectors-IPCollector)
  - [IPMISensorCollector](collectors-IPMISensorCollector)
  - [IPVSCollector](collectors-IPVSCollector)
  - [IcingaStatsCollector](collectors-IcingaStatsCollector)
  - [InterruptCollector](collectors-InterruptCollector)
- - [JCollectdCollector](collectors-JCollectdCollector) <sup>♦</sup>
+ - [JCollectdCollector](collectors-JCollectdCollector)
  - [JbossApiCollector](collectors-JbossApiCollector)
  - [JolokiaCollector](collectors-JolokiaCollector)
  - [KSMCollector](collectors-KSMCollector)
@@ -47,18 +50,18 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [KafkaCollector](collectors-KafkaCollector)
  - [LMSensorsCollector](collectors-LMSensorsCollector)
  - [LibvirtKVMCollector](collectors-LibvirtKVMCollector)
- - [LoadAverageCollector](collectors-LoadAverageCollector) <sup>♦</sup>
+ - [LoadAverageCollector](collectors-LoadAverageCollector)
  - [MemcachedCollector](collectors-MemcachedCollector)
  - [MemoryCgroupCollector](collectors-MemoryCgroupCollector)
- - [MemoryCollector](collectors-MemoryCollector) <sup>♦</sup>
+ - [MemoryCollector](collectors-MemoryCollector)
  - [MemoryDockerCollector](collectors-MemoryDockerCollector)
  - [MemoryLxcCollector](collectors-MemoryLxcCollector)
  - [MongoDBCollector](collectors-MongoDBCollector)
  - [MonitCollector](collectors-MonitCollector)
- - [MountStatsCollector](collectors-MountStatsCollector) <sup>♦</sup>
+ - [MountStatsCollector](collectors-MountStatsCollector)
  - [MySQLCollector](collectors-MySQLCollector)
  - [MySQLPerfCollector](collectors-MySQLPerfCollector)
- - [NagiosPerfdataCollector](collectors-NagiosPerfdataCollector) <sup>♦</sup>
+ - [NagiosPerfdataCollector](collectors-NagiosPerfdataCollector)
  - [NagiosStatsCollector](collectors-NagiosStatsCollector)
  - [NetAppCollector](collectors-NetAppCollector) <sup>♦</sup>
  - [NetscalerSNMPCollector](collectors-NetscalerSNMPCollector)
@@ -75,6 +78,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [OpenstackSwiftReconCollector](collectors-OpenstackSwiftReconCollector)
  - [OssecCollector](collectors-OssecCollector)
  - [PassengerCollector](collectors-PassengerCollector)
+ - [PgbouncerCollector](collectors-PgbouncerCollector)
  - [PhpFpmCollector](collectors-PhpFpmCollector)
  - [PingCollector](collectors-PingCollector)
  - [PostfixCollector](collectors-PostfixCollector)
@@ -89,7 +93,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [RabbitMQCollector](collectors-RabbitMQCollector)
  - [RedisCollector](collectors-RedisCollector)
  - [ResqueWebCollector](collectors-ResqueWebCollector)
- - [S3BucketCollector](collectors-S3BucketCollector) <sup>♦</sup>
+ - [S3BucketCollector](collectors-S3BucketCollector)
  - [SNMPCollector](collectors-SNMPCollector)
  - [SNMPInterfaceCollector](collectors-SNMPInterfaceCollector)
  - [SNMPRawCollector](collectors-SNMPRawCollector)
@@ -102,7 +106,6 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [SolrCollector](collectors-SolrCollector)
  - [SqsCollector](collectors-SqsCollector)
  - [SquidCollector](collectors-SquidCollector)
- - [StatsCollector](collectors-StatsCollector)
  - [SupervisordCollector](collectors-SupervisordCollector)
  - [TCPCollector](collectors-TCPCollector)
  - [TokuMXCollector](collectors-TokuMXCollector)
@@ -114,7 +117,7 @@ Note that the default collectors are noted via the super-script symbol <sup>♦<
  - [UsersCollector](collectors-UsersCollector)
  - [VMSDomsCollector](collectors-VMSDomsCollector)
  - [VMSFSCollector](collectors-VMSFSCollector)
- - [VMStatCollector](collectors-VMStatCollector) <sup>♦</sup>
+ - [VMStatCollector](collectors-VMStatCollector)
  - [VarnishCollector](collectors-VarnishCollector)
  - [WebsiteMonitorCollector](collectors-WebsiteMonitorCollector)
  - [XENCollector](collectors-XENCollector)

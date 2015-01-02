@@ -6,7 +6,6 @@ The MemoryCgroupCollector collects memory metric for cgroups
 Example config:
 
 ```
-method=Threaded
 memory_path=/sys/fs/cgroup/memory/
 skip=group\d+,mygroup\d\d
 enabled=True

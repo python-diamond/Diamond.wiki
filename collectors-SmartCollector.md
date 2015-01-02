@@ -1,7 +1,7 @@
 SmartCollector
 =====
 
-Collect data from S.M.A.R.T.'s attribute reporting (http://en.wikipedia.org/wiki/S.M.A.R.T.)
+Collect data from S.M.A.R.T.'s attribute reporting.
 
 #### Dependencies
 
