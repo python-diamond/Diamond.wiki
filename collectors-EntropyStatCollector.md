@@ -1,7 +1,7 @@
 EntropyStatCollector
 =====
 
-Uses /proc to collect available entropty
+Uses /proc to collect available entropy
 
 #### Dependencies
 
