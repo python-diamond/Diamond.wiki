@@ -14,6 +14,7 @@ Collect HAProxy Stats
 <table><tr><th>Setting</th><th>Default</th><th>Description</th><th>Type</th></tr>
 <tr><td>byte_unit</td><td>byte</td><td>Default numeric output(s)</td><td>str</td></tr>
 <tr><td>enabled</td><td>False</td><td>Enable collecting these metrics</td><td>bool</td></tr>
+<tr><td>servers</td><td>None</td><td>Comma-separated list of "sections" enabling collection from multiple sources (e.g. ports)</td><td>str</td></tr>
 <tr><td>ignore_servers</td><td>False</td><td>Ignore servers, just collect frontend and backend stats</td><td>bool</td></tr>
 <tr><td>measure_collector_time</td><td>False</td><td>Collect the collector run time in ms</td><td>bool</td></tr>
 <tr><td>metrics_blacklist</td><td>None</td><td>Regex to match metrics to block. Mutually exclusive with metrics_whitelist</td><td>NoneType</td></tr>
@@ -22,6 +23,32 @@ Collect HAProxy Stats
 <tr><td>url</td><td>http://localhost/haproxy?stats;csv</td><td>Url to stats in csv format</td><td>str</td></tr>
 <tr><td>user</td><td>admin</td><td>Username</td><td>str</td></tr>
 </table>
+
+#### Example Configuration
+
+```
+enabled = True
+url = https://localhost:8000/stats;csv
+user = <user>
+pass = <pass>
+```
+
+#### Example Configuration with Multiple Servers
+
+```
+enabled = True
+servers = thread1,thread2
+
+[thread1]
+url = https://localhost:8001/stats;csv
+user = <user>
+pass = <pass>
+
+[thread2]
+url = https://localhost:8002/stats;csv
+user = <user>
+pass = <pass>
+```
 
 #### Example Output
 
