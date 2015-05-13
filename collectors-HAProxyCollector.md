@@ -28,7 +28,7 @@ Collect HAProxy Stats
 
 ```
 enabled = True
-url = https://localhost:8000/stats;csv
+url = <url>
 user = <user>
 pass = <pass>
 ```
@@ -37,15 +37,15 @@ pass = <pass>
 
 ```
 enabled = True
-servers = thread1,thread2
+servers = haproxy1,haproxy2
 
-[thread1]
-url = https://localhost:8001/stats;csv
+[haproxy1]
+url = <url1>
 user = <user>
 pass = <pass>
 
-[thread2]
-url = https://localhost:8002/stats;csv
+[haproxy2]
+url = <url2>
 user = <user>
 pass = <pass>
 ```
@@ -614,4 +614,3 @@ servers.hostname.haproxy.trans-service.trans2.wretr 0.0
 
 ### This file was generated from the python source
 ### Please edit the source to make changes
-
