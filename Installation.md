@@ -22,7 +22,9 @@ Debian Squeeze / Ubuntu Precise
 ====
 
 ```sh
-$ sudo apt-get install make pbuilder python-mock python-configobj python-support cdbs
+$ sudo apt-get update
+$ sudo apt-get install make pbuilder python-mock python-configobj python-support cdbs devscripts
+$ git clone https://github.com/python-diamond/Diamond
 $ cd Diamond
 $ make builddeb
 $ sudo dpkg -i build/diamond_3.5.8_all.deb #(check version number properly)
