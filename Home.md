@@ -13,7 +13,7 @@ it features an API for implementing custom collectors for gathering metrics from
 ## [Custom Collectors](wiki/CustomCollectors)
 ## [Handlers](wiki/Handlers)
 
-## [Example Userscripts](wiki/UserScripts)
+## [Example Userscripts](wiki/Example-Userscripts)
 
 ## [Coding Standards](wiki/CodingStandards)
 
