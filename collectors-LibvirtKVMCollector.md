@@ -29,7 +29,35 @@ specific to the compute node</td><td>bool</td></tr>
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+instances.one-1055.libvirt-kvm.cpu.0.time 0 1440161306
+instances.one-1055.libvirt-kvm.cpu.total.time 0 1440161306
+instances.one-1055.libvirt-kvm.block.vda.write_bytes 4400350208 1440161306
+instances.one-1055.libvirt-kvm.block.vda.write_reqs 704885 1440161306
+instances.one-1055.libvirt-kvm.block.vda.read_bytes 1932557312 1440161306
+instances.one-1055.libvirt-kvm.block.vda.read_reqs 26338 1440161306
+instances.one-1055.libvirt-kvm.block.total.write_bytes 4400350208 1440161306
+instances.one-1055.libvirt-kvm.block.total.write_reqs 704885 1440161306
+instances.one-1055.libvirt-kvm.block.total.read_bytes 1932557312 1440161306
+instances.one-1055.libvirt-kvm.block.total.read_reqs 26338 1440161306
+instances.one-1055.libvirt-kvm.net.vnet7.rx_packets 284045 1440161306
+instances.one-1055.libvirt-kvm.net.vnet7.rx_errors 0 1440161306
+instances.one-1055.libvirt-kvm.net.vnet7.rx_bytes 57659534 1440161306
+instances.one-1055.libvirt-kvm.net.vnet7.tx_errors 0 1440161306
+instances.one-1055.libvirt-kvm.net.vnet7.tx_bytes 48057924 1440161306
+instances.one-1055.libvirt-kvm.net.vnet7.tx_drops 0 1440161306
+instances.one-1055.libvirt-kvm.net.vnet7.tx_packets 140529 1440161306
+instances.one-1055.libvirt-kvm.net.vnet7.rx_drops 0 1440161306
+instances.one-1055.libvirt-kvm.net.total.rx_packets 284045 1440161306
+instances.one-1055.libvirt-kvm.net.total.rx_errors 0 1440161306
+instances.one-1055.libvirt-kvm.net.total.rx_bytes 57659534 1440161306
+instances.one-1055.libvirt-kvm.net.total.tx_errors 0 1440161306
+instances.one-1055.libvirt-kvm.net.total.tx_bytes 48057924 1440161306
+instances.one-1055.libvirt-kvm.net.total.tx_drops 0 1440161306
+instances.one-1055.libvirt-kvm.net.total.tx_packets 140529 1440161306
+instances.one-1055.libvirt-kvm.net.total.rx_drops 0 1440161306
+instances.one-1055.libvirt-kvm.memory.nominal 8589934592 1440161306
+instances.one-1055.libvirt-kvm.memory.rss 2637795328 1440161306
+
 ```
 
 ### This file was generated from the python source
