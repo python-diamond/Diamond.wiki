@@ -24,7 +24,13 @@ Univa Grid Engine and Open Grid Scheduler.
 #### Example Output
 
 ```
-__EXAMPLESHERE__
+servers.hostname.gridengine.queues.queue_name.load 0 1443394813
+servers.hostname.gridengine.queues.queue_name.used 0 1443394813
+servers.hostname.gridengine.queues.queue_name.resv 0 1443394813
+servers.hostname.gridengine.queues.queue_name.available 82 1443394813
+servers.hostname.gridengine.queues.queue_name.total 82 1443394813
+servers.hostname.gridengine.queues.queue_name.temp_disabled 0 1443394813
+servers.hostname.gridengine.queues.queue_name.manual_intervention 0 1443394813
 ```
 
 ### This file was generated from the python source
