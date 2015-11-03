@@ -8,7 +8,7 @@ by their apps, tools and services into actionable insight.
 
 #### Dependencies
 
-  * [dogapi]
+  * [dogapi](https://github.com/DataDog/dogapi)
 
 #### Configuration
 
