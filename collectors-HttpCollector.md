@@ -10,6 +10,7 @@ Collect statistics from a HTTP or HTTPS connexion
 #### Usage
 Add the collector config as :
 
+```
 enabled = True
 ttl_multiplier = 2
 path_suffix = ""
@@ -17,6 +18,7 @@ measure_collector_time = False
 byte_unit = byte,
 req_vhost = www.my_server.com
 req_url = https://www.my_server.com/, https://www.my_server.com/assets/jquery.js
+```
 
 Metrics are collected as :
     - servers.<hostname>.http.<url>.size (size of the page received in bytes)
